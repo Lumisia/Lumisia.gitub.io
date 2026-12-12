@@ -54,37 +54,37 @@ items = [
 [[monitoring_links]]
 label = "Jaeger"
 reason = "백엔드 요청 추적 — Spring Boot가 Jaeger로 전송한 실제 요청의 처리 시간과 추적 기록을 확인할 수 있습니다. 최근 1시간의 backend_team 서비스를 조회합니다."
-url   = "https://jaeger.fileinnout.com/search?service=backend_team&lookback=1h&limit=20"
+url   = "https://jaeger.lumisia.dev/search?service=backend_team&lookback=1h&limit=20"
 icon  = "jaeger"
 
 [[monitoring_links]]
 label = "Dashboard"
 reason = "Kubernetes 워크로드 현황 — 서비스가 실제 k3s 클러스터에서 돌아가고 있음을 Pod 단위로 확인할 수 있습니다 (읽기 전용 공개)."
-url   = "https://dashboard.fileinnout.com/#/workloads?namespace=fileinnout"
+url   = "https://dashboard.lumisia.dev/#/workloads?namespace=fileinnout"
 icon  = "kubernetes"
 
 [[monitoring_links]]
 label = "Swagger"
 reason = "백엔드 API 명세 — 문서 캡처가 아니라 실제 운영 서버에 바로 호출해볼 수 있도록 열어뒀습니다."
-url   = "https://swagger.fileinnout.com/"
+url   = "https://swagger.lumisia.dev/"
 icon  = "swagger"
 
 [[monitoring_links]]
 label = "Kiali"
 reason = "서비스 메시 토폴로지 — Istio 메시 안에서 서비스 간 트래픽 흐름을 시각적으로 확인할 수 있습니다."
-url   = "https://kiali.fileinnout.com/kiali/console/mesh?duration=300&refresh=60000&meshLayout=dagre"
+url   = "https://kiali.lumisia.dev/kiali/console/mesh?duration=300&refresh=60000&meshLayout=dagre"
 icon  = "kiali"
 
 [[monitoring_links]]
 label = "Prometheus"
 reason = "메트릭 수집 파이프라인 — 어떤 대상을 어떻게 스크랩하는지 /targets 상태를 그대로 공개합니다."
-url   = "https://prometheus.fileinnout.com/targets"
+url   = "https://prometheus.lumisia.dev/targets"
 icon  = "prometheus"
 
 [[monitoring_links]]
 label = "Grafana"
 reason = "운영 메트릭 대시보드 — 서버 노드의 CPU·메모리·네트워크를 실시간 그래프로 확인할 수 있습니다."
-url   = "https://grafana.fileinnout.com/d/rYdddlPWk/node-exporter-full?orgId=1&from=now-5m&to=now&timezone=browser&var-ds_prometheus=PBFA97CFB590B2093&var-job=kubernetes-service-endpoints&refresh=1m"
+url   = "https://grafana.lumisia.dev/d/rYdddlPWk/node-exporter-full?orgId=1&from=now-5m&to=now&timezone=browser&var-ds_prometheus=PBFA97CFB590B2093&var-job=kubernetes-service-endpoints&refresh=1m"
 icon  = "grafana"
 
 [[contributions]]
